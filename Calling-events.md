@@ -1,0 +1,1 @@
+Calling events is easy: allocate and intialise the event in question, and call UEventManager::CallEventSafely. If you have an interactive event, you just have one more step and that is analysing the data that was written into your event.

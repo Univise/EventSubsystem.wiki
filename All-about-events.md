@@ -30,7 +30,6 @@ When declaring events, always specify in the documentation what type of context 
         float DamageAmount;
 
     };
-`
 
 
 

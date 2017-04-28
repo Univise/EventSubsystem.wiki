@@ -10,8 +10,6 @@ To declare a custom event you need to simply create another struct that inherits
 
 When declaring events, always specify in the documentation what type of context the event is for: is it an informing or interactive event? Also, briefly note when the event is called. Below you will find a model event:
 
-`
-
     /** Interactive event: Called just before a destructible, NPC, or player takes damage. */
     USTRUCT()
     struct FPreDamageEntityEvent : public FEventBase

@@ -32,9 +32,7 @@ public:
     UPROPERTY()
     class UDamageType* DamageTypeToApply;
 
-    /**
-     * The amount of damage that will be applied to the entity.
-     */
+    /** The amount of damage that will be applied to the entity.*/
     UPROPERTY()
     float DamageAmount;
 

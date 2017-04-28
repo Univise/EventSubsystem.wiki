@@ -10,29 +10,25 @@ To declare a custom event you need to simply create another struct that inherits
 
 When declaring events, always specify in the documentation what type of context the event is for: is it an informing or interactive event? Also, briefly note when the event is called. Below you will find a model event:
 
-`/**
- * Interactive event: Called just before a destructible, NPC, or player takes damage. 
- */
+`/** Interactive event: Called just before a destructible, NPC, or player takes damage. */
 USTRUCT()
 struct FPreDamageEntityEvent : public FEventBase
 {
     GENERATED_BODY();
 public:
 
-    /**
-     * The entity that will receive a call to TakeDamage. Typically a pawn but can also be applied 
-     * to destructable actors.
-     */
+    /** The entity that will receive a call to TakeDamage. Typically a pawn but can also be applied to destructable actors. */
+
     UPROPERTY()
     class AActor* ActorToDamage;
 
-    /**
-     * The type of damage that will be set in Unreal's built-in FDamageEvent.
-     */
+    /** The type of damage that will be set in Unreal's built-in FDamageEvent.*/
+
     UPROPERTY()
     class UDamageType* DamageTypeToApply;
 
     /** The amount of damage that will be applied to the entity.*/
+
     UPROPERTY()
     float DamageAmount;
 
